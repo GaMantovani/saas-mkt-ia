@@ -1,0 +1,31 @@
+{
+  "name": "regulamkt-ai-unified",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma Unificada SaaS de Marketing com IA para Profissionais Regulados (Fusão A: Postiz/TryPost/Mixpost + B: Agentic Ads Studio + C: OpenCMO + D: AuditSocials/AdGuardAi + Conselhos BR)",
+  "scripts": {
+    "dev": "next dev -p 3040",
+    "build": "next build",
+    "start": "next start -p 3040",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.475.0",
+    "next": "15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.0.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.9",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.13.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.8.2"
+  }
+}

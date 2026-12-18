@@ -1,0 +1,8 @@
+D1-auditsocials-compliance|https://github.com/auditsocials/auditsocials-compliance-mcp.git|360d007a18bd9e6fb3e0fcfcb415cebedbe2f0f6
+D2-adguard-ai|https://github.com/Haresh-729/AdGuardAi.git|4dd18eace71dc5301b9efbc0339624538e876cec
+A2-postiz-cheap|https://github.com/SamurAIGPT/postiz-cheap.git|38b2f82b0d0b868c9b78b3617f099c808cb12bb6
+A4-mixpost|https://github.com/inovector/mixpost.git|41f3dcc4b7d6a2141db7b1112efde33d2d19df2f
+B1-agentic-ads-studio|https://github.com/masgant99/nalarin-agentic-ads-studio.git|c500cc5a132142ff3de815bf6d15c50d490ea522
+A1-postiz-app|https://github.com/gitroomhq/postiz-app.git|ed3eeb6df2054dbc9697b2a525967553b471f31b
+C1-opencmo|https://github.com/Lling0000/OpenCMO.git|20351c43cca67386c17ca0088b5cce0ce962da7e
+A3-trypost|https://github.com/trypostit/trypost.git|62ab4149d6708821ec16e37d2baa515d44cec679

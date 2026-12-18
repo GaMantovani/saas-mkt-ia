@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eminegurcu/auditsocials-compliance-mcp",
+  "title": "AuditSocials Compliance",
+  "description": "Pre-publish policy check for AI-generated social & ad content across 8 platforms.",
+  "repository": {
+    "url": "https://github.com/auditsocials/auditsocials-compliance-mcp",
+    "source": "github"
+  },
+  "version": "0.1.4",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "auditsocials-compliance-mcp",
+      "version": "0.1.4",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "AUDITSOCIALS_API_KEY",
+          "description": "Your AuditSocials Compliance API key. Get one free at https://www.auditsocials.com/compliance-api",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

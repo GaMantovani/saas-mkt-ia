@@ -1,0 +1,21 @@
+node_modules/
+.next/
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Proteção estrita contra vazamento de chaves e credenciais
+.env
+.env.*
+!.env.example
+!upstream/**/.env.example
+!upstream/**/.env.docker.example
+*.pem
+*.key
+*.p12
+*credentials*.json
+*service-account*.json
+.DS_Store
+tsconfig.tsbuildinfo

@@ -1,0 +1,92 @@
+{
+    "name": "inovector/mixpost",
+    "description": "Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.",
+    "keywords": [
+        "open-source",
+        "self-hosted",
+        "social-media-scheduler",
+        "social-media-management",
+        "mastodon",
+        "bluesky",
+        "pixelfed",
+        "fediverse",
+        "hootsuite-alternative"
+    ],
+    "homepage": "https://github.com/inovector/mixpost",
+    "license": "AGPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Dima Botezatu",
+            "email": "dima@inovector.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-fileinfo": "*",
+        "bacon/bacon-qr-code": "^3.0",
+        "guzzlehttp/guzzle": "^7.10",
+        "illuminate/contracts": "^12.0|^13.0",
+        "inertiajs/inertia-laravel": "^3.0",
+        "inovector/xoauth": "^0.2",
+        "intervention/image": "^4.4",
+        "laravel/horizon": "^5.52",
+        "php-ffmpeg/php-ffmpeg": "^1.5",
+        "pragmarx/google2fa": "^9.0",
+        "spatie/laravel-package-tools": "^1.93",
+        "spatie/temporary-directory": "^2.4",
+        "tightenco/ziggy": "^2.7"
+    },
+    "require-dev": {
+        "laradumps/laradumps": "^5.5",
+        "nunomaduro/collision": "^8.9",
+        "orchestra/testbench": "^10.13|^11.3",
+        "pestphp/pest": "^4.7",
+        "pestphp/pest-plugin-faker": "^4.0",
+        "pestphp/pest-plugin-laravel": "^4.1",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan-deprecation-rules": "^2.0",
+        "phpstan/phpstan-phpunit": "^2.0",
+        "phpunit/phpunit": "^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Inovector\\Mixpost\\": "src",
+            "Inovector\\Mixpost\\Database\\Factories\\": "database/factories"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Inovector\\Mixpost\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "analyse": "vendor/bin/phpstan analyse",
+        "test": "vendor/bin/pest",
+        "test-parallel": "vendor/bin/pest --parallel",
+        "test-coverage": "vendor/bin/pest --coverage",
+        "format": "vendor/bin/pint"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Inovector\\Mixpost\\MixpostServiceProvider"
+            ],
+            "aliases": {
+                "Mixpost": "Inovector\\Mixpost\\Facades\\Mixpost"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

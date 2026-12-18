@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /workspace
+Disallow: /console
+Disallow: /approvals
+Disallow: /chat
+Disallow: /projects/
+
+Sitemap: https://www.aidcmo.com/sitemap.xml

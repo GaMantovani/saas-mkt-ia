@@ -1,0 +1,60 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'title' => 'MCP',
+    'subtitle' => 'AI 어시스턴트를 연결하세요.',
+    'copy' => '복사',
+    'name_label' => '이름',
+    'url_label' => '서버 URL',
+    'config_label' => '설정',
+    'connect_app' => '앱 연결',
+    'connected_description' => '로그인한 어시스턴트입니다. 더 이상 쓰지 않는 연결은 해제할 수 있습니다.',
+    'connected_empty_title' => '연결된 앱이 없습니다',
+    'connected_empty' => 'Claude, ChatGPT 또는 다른 앱을 연결하면 여기에 표시돼요.',
+    'disconnect' => '연결 해제',
+    'disconnect_title' => '앱 연결 해제',
+    'disconnect_confirm' => 'TryPost에서 앱 로그인을 해제합니다. MCP를 다시 쓰려면 다시 연결해야 합니다.',
+    'disconnected' => '앱 연결이 해제되었습니다.',
+    'copied' => '복사됨',
+    'last_used' => '최근 사용',
+    'never' => '없음',
+    'connector_name' => 'TryPost',
+
+    'authorize' => [
+        'page_title' => '애플리케이션 승인 - TryPost',
+        'app_title' => 'MCP 승인',
+        'heading' => ':client 승인',
+        'intro' => '이 애플리케이션은 다음을 할 수 있습니다:',
+        'intro_capability' => '사용 가능한 MCP 기능 사용.',
+        'logged_in_as' => '로그인한 계정:',
+        'workspace' => '워크스페이스:',
+        'workspace_scope' => '이 연결은 선택한 워크스페이스에만 접근합니다.',
+        'permissions' => '권한:',
+        'cancel' => '취소',
+        'approve' => '승인',
+        'approving' => '승인 중...',
+        'select_workspace' => '워크스페이스 선택',
+        'search_workspace' => '워크스페이스 검색...',
+        'no_workspace_found' => '워크스페이스를 찾을 수 없습니다',
+        'scope_mcp_use' => 'MCP 서버 사용',
+        'error_page_title' => '승인 실패 - TryPost',
+        'error_title' => '연결할 수 없습니다',
+        'error_body' => '이 승인 요청은 유효하지 않거나 만료되었습니다. 이 창을 닫고 MCP 클라이언트에서 다시 연결해 주세요.',
+        'error_code' => '오류: :error',
+    ],
+
+    'dialog' => [
+        'title' => 'TryPost를 :client에 연결',
+        'description' => '1분 정도 걸려요. 연결되면 이 페이지가 바로 업데이트돼요.',
+        'open' => ':client 열기',
+        'steps' => [
+            'open' => ':client에서 TryPost를 열고 연결 클릭',
+            'login' => 'TryPost에 로그인하고 워크스페이스 선택',
+            'add_chatgpt' => 'ChatGPT에서 Developer mode를 켜고 커넥터를 만든 뒤 아래 값을 붙여넣으세요. ChatGPT가 공개 HTTPS로 TryPost 주소에 접근할 수 있어야 합니다.',
+            'add_claude' => 'Claude에서 사용자 지정 커넥터를 추가하고 아래 값을 붙여넣으세요. Claude가 공개 HTTPS로 TryPost 주소에 접근할 수 있어야 합니다.',
+        ],
+        'waiting' => 'AI 연결을 기다리는 중…',
+    ],
+];
