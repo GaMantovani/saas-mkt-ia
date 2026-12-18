@@ -27,6 +27,8 @@ Nenhum humano precisa operar: **7 Especialistas de IA** escaneiam o site em 60 s
 
 ## Como Rodar Localmente
 
+> **Vai integrar este repositório com um backend Supabase / Edge Functions / Meta & Google Ads / Asaas já existente?** Leia o passo a passo direto em **[`GUIA_INTEGRACAO_PRODUCAO.md`](./GUIA_INTEGRACAO_PRODUCAO.md)**.
+
 ```bash
 export PATH="$HOME/.nvm/versions/node/v22.23.4/bin:$PATH"
 npm install
